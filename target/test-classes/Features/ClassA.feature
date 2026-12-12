@@ -5,3 +5,6 @@ Scenario: Validation of Class A with valid credentials
 Given User launch application
 When User enter valid username and password and clicks Login Button
 Then User verifies Home Page is displayed
+When User verify profile image is displayed
+
+

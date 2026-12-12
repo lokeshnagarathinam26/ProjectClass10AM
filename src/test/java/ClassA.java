@@ -31,4 +31,19 @@ public class ClassA {
 
 	}
 
+	private void maven() {
+		System.out.println("Project Management");
+
+	}
+
+	private void pom() {
+		System.out.println("Design pattern");
+
+	}
+
+	private void base() {
+		System.out.println("Utility Class");
+
+	}
+
 }
